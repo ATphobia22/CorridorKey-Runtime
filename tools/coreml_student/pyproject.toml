@@ -8,7 +8,7 @@ dependencies = [
     # coremltools release notes flag 2.6 as untested and occasionally mis-
     # traces 5D SDPA operations. Staying on 2.5 preserves Core ML export
     # reliability for slice 0.7.5-5d.
-    "torch==2.5.1",
+    "torch==2.8.0",
     "torchvision==0.20.1",
     "numpy<2.0",
     "coremltools>=8.3,<9",
